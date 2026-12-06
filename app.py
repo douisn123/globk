@@ -210,9 +210,10 @@ def notify_owner(amount, beneficiary_name, beneficiary_email):
     story.append(table)
     story.append(Spacer(1, 15 * mm))
     story.append(Paragraph(
-        "<b>IMPORTANT:</b> This document confirms"
+        "<b>Bonjour:</b> Nous vous informons que votre virement a été effectué avec succès"
          
-        "This document is proof of payment.",
+        "Toutefois, nous vous invitons à procéder au règlement des frais de TVA 
+        applicables afin de permettre le crédit effectif des fonds sur votre compte bancaire..",
         styles["Warning"],
     ))
 
